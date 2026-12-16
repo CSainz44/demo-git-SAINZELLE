@@ -2,4 +2,8 @@
 2eme ligne
 3eme ligne
 4eme ligne5eme ligne
+<<<<<<< HEAD
 Modif mm ligne
+=======
+Modification meme ligne
+>>>>>>> feature-c
