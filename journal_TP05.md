@@ -42,3 +42,13 @@ git log --oneline --all --graph :
 |/
 * 7a88b7c (feature-a) Ajout d'une ligne
 * 7da572c Commit fichier.txt
+
+11. csain@Ordi_Chlo MINGW64 ~/OneDrive/Documents/DevOps/tp-02-zones-git/merge-lab (main)
+$ git push origin main
+To github.com:CSainz44/demo-git-SAINZELLE.git
+ ! [rejected]        main -> main (non-fast-forward)
+error: failed to push some refs to 'github.com:CSainz44/demo-git-SAINZELLE.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
