@@ -52,3 +52,14 @@ hint: Updates were rejected because the tip of your current branch is behind
 hint: its remote counterpart. If you want to integrate the remote changes,
 hint: use 'git pull' before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
+
+13. 22:13 Je pense git push --force-with-lease va refuser le push. Le poste B vient de publier le commit B1 sur GitHub, mais le poste A n'a pas encore actualisé sa référence origin/main, rien ne sera validé.
+
+Réponse de Git Verbatim : csain@Ordi_Chlo MINGW64 ~/OneDrive/Documents/DevOps/tp-02-zones-git/merge-LAB (main)
+$ git push --force-with-lease origin main
+To github.com:CSainz44/demo-git-SAINZELLE.git
+ ! [rejected]        main -> main (stale info)
+error: failed to push some refs to 'github.com:CSainz44/demo-git-SAINZELLE.git'
+
+Git a bien refusé le push dans ce message. 
