@@ -65,3 +65,7 @@ error: failed to push some refs to 'github.com:CSainz44/demo-git-SAINZELLE.git'
 Git a bien refusé le push dans ce message. 
 
 14. Si je relance git push --force-with-lease,cela sera validé puisque origin/main connait maintenant le commit B1, cependant cela pourrait écraser l'historique distant et faire disparaitre B1 de la brance main sur GitHub.
+
+15. la commande rebase m'a affiché "Current branch main is up to date"
+Le rebase n'a donc pas été effectué, car un commit de fusion avait déja intégré les modifications locales et distantes. Le commit B1 et le commit X étaient donc deja présents dans l'historique commun. 
+La correction du message de X n'a pas été perdue dans mon historique actuel, car le commit X est toujours visible.
