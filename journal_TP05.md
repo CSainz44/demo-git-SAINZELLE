@@ -69,3 +69,7 @@ Git a bien refusé le push dans ce message.
 15. la commande rebase m'a affiché "Current branch main is up to date"
 Le rebase n'a donc pas été effectué, car un commit de fusion avait déja intégré les modifications locales et distantes. Le commit B1 et le commit X étaient donc deja présents dans l'historique commun. 
 La correction du message de X n'a pas été perdue dans mon historique actuel, car le commit X est toujours visible.
+
+18. URL de l'Issue : https://github.com/CSainz44/demo-git-SAINZELLE/issues/1
+
+URL du commit : https://github.com/CSainz44/demo-git-SAINZELLE/commit/d22517e
