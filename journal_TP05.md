@@ -63,3 +63,5 @@ To github.com:CSainz44/demo-git-SAINZELLE.git
 error: failed to push some refs to 'github.com:CSainz44/demo-git-SAINZELLE.git'
 
 Git a bien refusé le push dans ce message. 
+
+14. Si je relance git push --force-with-lease,cela sera validé puisque origin/main connait maintenant le commit B1, cependant cela pourrait écraser l'historique distant et faire disparaitre B1 de la brance main sur GitHub.
